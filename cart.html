@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Your Cart - Shopping Hub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+    <div class="header-left">
+        <a href="products.html" class="btn btn-text">⬅ Back to Products</a>
+    </div>
+    <div class="header-center">
+        <h1 class="logo">🛒 Your Cart</h1>
+    </div>
+    <div class="header-right">
+        <span class="user-display">User: <span id="currentUserLabel"></span></span>
+    </div>
+</header>
+
+<main class="main">
+    <section class="section">
+        <h2 class="section-title">Cart Items</h2>
+        <p class="section-subtitle">Review items, remove, or clear your cart.</p>
+
+        <div id="cartLoader" class="info-text">Loading cart...</div>
+        <div id="cartError" class="error-text" style="display:none;"></div>
+
+        <div class="cart-actions">
+        <button id="refreshCartBtn" class="btn btn-secondary">🔄 Refresh Cart</button>
+        <button id="clearCartBtn" class="btn btn-danger">🗑 Clear Cart</button>
+        <button id="checkoutBtn" class="btn btn-primary">💳 Checkout</button>
+        </div>
+
+        <div id="cartEmpty" class="info-text" style="display:none;">
+            Your cart is empty. <a href="products.html">Add some products →</a>
+        </div>
+
+        <table id="cartTable" class="table" style="display:none;">
+            <thead>
+            <tr>
+                <th>Product</th>
+                <th>Price (each)</th>
+                <th>Quantity</th>
+                <th>Subtotal</th>
+                <th style="text-align:center;">Actions</th>
+            </tr>
+            </thead>
+            <tbody id="cartTableBody">
+            <!-- rows added by JS -->
+            </tbody>
+            <tfoot>
+            <tr>
+                <td colspan="3" class="total-label">Total:</td>
+                <td id="cartTotal" class="total-value">$0.00</td>
+                <td></td>
+            </tr>
+            </tfoot>
+        </table>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>Microservices E-Commerce · Cart</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

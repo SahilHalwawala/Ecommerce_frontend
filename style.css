@@ -1,0 +1,215 @@
+/* ========== RESET ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Arial", sans-serif;
+}
+
+body {
+    background: #f5f4fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ========== HEADER (Updated to Match the Sample UI) ========== */
+.header {
+    width: 100%;
+    background: #0094ff; /* Blue top bar */
+    padding: 20px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 0 0 14px 14px; /* Rounded bottom corners */
+    color: white;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: white;
+}
+
+.user-label {
+    color: white;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-label input {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    width: 180px;
+}
+
+.header-right .btn-secondary {
+    background: white;
+    color: #007bff;
+    font-weight: bold;
+}
+
+/* ========== MAIN CONTENT ========== */
+.main {
+    padding: 30px;
+}
+
+/* Titles */
+.section-title {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.section-subtitle {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* ========== PRODUCT GRID ========== */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+/* ========== PRODUCT CARDS ========== */
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 14px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card-img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background: #e9f3ff; /* light blue background for images */
+    border-radius: 10px;
+}
+
+.card-title {
+    margin: 10px 0 4px;
+    font-size: 19px;
+    font-weight: bold;
+    color: #333;
+}
+
+.card-price {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 5px 0 10px;
+    color: #444;
+}
+
+.stock-text {
+    font-size: 13px;
+    color: #777;
+    opacity: 0.8;
+    margin-bottom: 5px;
+}
+
+/* Inputs */
+.input-qty {
+    width: 55px;
+    padding: 6px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Buttons */
+.btn {
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.15s;
+}
+
+.btn-primary {
+    background: #ffc107; /* Yellow like sample UI */
+    color: #333;
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    background: #e6ae05;
+}
+
+.btn-secondary {
+    background: #0056b3;
+    color: white;
+    border-radius: 8px;
+}
+
+.btn-danger {
+    background: #d9534f;
+    color: white;
+}
+
+.btn-small {
+    padding: 5px 9px;
+    font-size: 12px;
+}
+
+/* ========== CART TABLE ========== */
+.table {
+    width: 100%;
+    background: white;
+    border-collapse: collapse;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.table th,
+.table td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+.total-label {
+    text-align: right;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.total-value {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Cart Image */
+.cart-img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin-right: 10px;
+}
+
+.cart-product-info {
+    display: flex;
+    align-items: center;
+}
+
+/* Footer */
+.footer {
+    margin-top: 40px;
+    padding: 20px;
+    background: #eee;
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+}
